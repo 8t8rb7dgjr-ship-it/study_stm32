@@ -32,10 +32,12 @@ int main(void)
     
     while(1)
     { 
-        HAL_GPIO_WritePin(GPIOC,GPIO_PIN_13,GPIO_PIN_RESET);    /* PB5÷√1 */ 
-        delay_ms(100);
-        HAL_GPIO_WritePin(GPIOC,GPIO_PIN_13,GPIO_PIN_SET);    /* PB5÷√0 */ 
-        delay_ms(100);
+        //HAL_GPIO_WritePin(GPIOC,GPIO_PIN_13,GPIO_PIN_RESET);    /* PB5÷√1 */ 
+        //delay_ms(100);
+        //HAL_GPIO_WritePin(GPIOC,GPIO_PIN_13,GPIO_PIN_SET);    /* PB5÷√0 */ 
+        //delay_ms(100);
+			  HAL_GPIO_TogglePin(GPIOC, GPIO_PIN_13);
+			  delay_ms(500);
     }
 }
 
