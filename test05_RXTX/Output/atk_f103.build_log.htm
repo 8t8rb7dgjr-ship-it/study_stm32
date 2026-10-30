@@ -1,0 +1,72 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.43.1.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: hxg hxg, hxg, LIC=14HV2-9RRS0-01FP1-CFK13-GC9LK-ZVJBG
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.43.0.0
+Toolchain Path:  D:\Work_download\ARM\ARM_Compiler_5.06u7\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.43.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.3.1.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+D:\Work_download\study_stm32\test05_RXTX\Projects\MDK-ARM\atk_f103.uvprojx
+Project File Date:  10/30/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Work_download\ARM\ARM_Compiler_5.06u7\Bin'
+Rebuild target 'LED'
+assembling startup_stm32f103xe.s...
+compiling system_stm32f1xx.c...
+compiling main.c...
+compiling delay.c...
+compiling stm32f1xx_hal_rcc_ex.c...
+compiling stm32f1xx_hal_usart.c...
+compiling stm32f1xx_hal_gpio_ex.c...
+compiling led.c...
+compiling stm32f1xx_hal_uart.c...
+..\..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_uart.c(222): warning:  #47-D: incompatible redefinition of macro "UART_WORDLENGTH_9B"  (declared at line 248 of "..\..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_uart.h")
+  #define UART_WORDLENGTH_9B                  0x00001000U
+..\..\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_uart.c: 1 warning, 0 errors
+compiling sys.c...
+compiling stm32f1xx_hal_cortex.c...
+compiling stm32f1xx_it.c...
+compiling stm32f1xx_hal.c...
+compiling usart.c...
+..\..\Drivers\SYSTEM\usart\usart.c(144): warning:  #1-D: last line of file ends without a newline
+  }
+..\..\Drivers\SYSTEM\usart\usart.c: 1 warning, 0 errors
+compiling stm32f1xx_hal_gpio.c...
+compiling stm32f1xx_hal_rcc.c...
+compiling stm32f1xx_hal_dma.c...
+linking...
+Program Size: Code=5236 RO-data=360 RW-data=24 ZI-data=1696  
+FromELF: creating hex file...
+"..\..\Output\atk_f103.axf" - 0 Error(s), 2 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil::STM32F1xx_DFP@2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  D:/Work_download/keil5_pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
